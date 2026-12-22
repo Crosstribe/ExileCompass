@@ -1,15 +1,15 @@
 {
-  "build": 202612221655,
+  "build": 202612221700,
   "ver": "1.0",
-  "notes": "Автообновление через быстрый CDN (jsDelivr) + таймаут, чтобы не зависало.",
+  "notes": "Фон окна теперь показывает выбранный цвет ярче (не притемняется почти до чёрного).",
   "files": [
     {
       "p": "ExileCompass.ps1",
-      "s": "33c2bce4bf2cf0e9abed5c518f0fc38178ee6bbf060409b61c3ed3f6f2ea66c1"
+      "s": "5887e6f737ea7d40269393373b0178f8667f4c5a1c4e39bfdbd7ac7c4ef2c174"
     },
     {
       "p": "data/update.json",
-      "s": "396e1b9ad478e07af1e749a9ecf81c298d3a69648c92c8163d33fc8468c7d6e6"
+      "s": "9dbfbbcfcce7f76ba7e1a65b0f9003ea617db0376dd9fc972e9e6f81393f1212"
     },
     {
       "p": "data/route.json",
