@@ -1,15 +1,15 @@
 {
-  "build": "202612221800",
+  "build": "202612221820",
   "ver": "1.0",
-  "notes": "Ценники на вещах в ритуале убраны",
+  "notes": "Галочки у свойств в оценке",
   "files": [
     {
       "p": "ExileCompass.ps1",
-      "s": "a8e9d8f358a77531acdaaf25186b578d86bba96806ab352e73c5d88ccad921b4"
+      "s": "a83ce329245a8c143f6f71f5603c2aa3e6633a671159e1daf54263cf479664fe"
     },
     {
       "p": "data/update.json",
-      "s": "14f764f7334fd3c61af75bb78eaa2cd2624f9ed5b28c329544ba2eb203963588"
+      "s": "6ee1151740c198efd2851d571a527f7105347b53319b81db876718247669fa76"
     },
     {
       "p": "data/route.json",
@@ -23,6 +23,5 @@
       "p": "data/guides.json",
       "s": "953d942bfd59cedfec4152406163018ae374ff1e502b69ff990b02b1f74e06f3"
     }
-  ],
-  "base": "https://cdn.jsdelivr.net/gh/Crosstribe/ExileCompass@c9d167af6e4e3c9f549a4e1d98f01714bf48d8c2/"
+  ]
 }
