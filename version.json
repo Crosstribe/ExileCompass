@@ -1,15 +1,15 @@
 {
-  "build": "202612221733",
+  "build": "202612221740",
   "ver": "1.0",
-  "notes": "Добавлена белая тема",
+  "notes": "Ценники на вещах в ритуале выключены",
   "files": [
     {
       "p": "ExileCompass.ps1",
-      "s": "752d662fe8f0ab0e9a102be3773967a73f1c1c3f4e763b86ac9171bc30e44ffe"
+      "s": "ecf0937b3197a946a47ceebb099902ee64dd82033f225b5d2fd2aeebd87f67fb"
     },
     {
       "p": "data/update.json",
-      "s": "db418e6c8d8349250594e1ecf707615a6d5918bfa70ef3301c3a11b53b6d3469"
+      "s": "187cb62fc72cbd84480a2cc93b82ea694ed22a2f6208552e9240af6494b16dcb"
     },
     {
       "p": "data/route.json",
@@ -23,6 +23,5 @@
       "p": "data/guides.json",
       "s": "953d942bfd59cedfec4152406163018ae374ff1e502b69ff990b02b1f74e06f3"
     }
-  ],
-  "base": "https://cdn.jsdelivr.net/gh/Crosstribe/ExileCompass@c10dda87aec3ce29a4202c0157cf736cef4f9d78/"
+  ]
 }
