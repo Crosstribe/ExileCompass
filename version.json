@@ -1,15 +1,15 @@
 {
-  "build": 202612221700,
+  "build": "202612221720",
   "ver": "1.0",
-  "notes": "Фон окна теперь показывает выбранный цвет ярче (не притемняется почти до чёрного).",
+  "notes": "Новая палитра выбора цвета (как в Google)",
   "files": [
     {
       "p": "ExileCompass.ps1",
-      "s": "5887e6f737ea7d40269393373b0178f8667f4c5a1c4e39bfdbd7ac7c4ef2c174"
+      "s": "6998729118c174a62fedfee80827be0ab4da59ca98f72c3cf0c4dff70a6938c2"
     },
     {
       "p": "data/update.json",
-      "s": "9dbfbbcfcce7f76ba7e1a65b0f9003ea617db0376dd9fc972e9e6f81393f1212"
+      "s": "edeaac37f86a0acfde08a1ad4b0cd1c2d1d12764bbf27e0f54ab49f9d0944807"
     },
     {
       "p": "data/route.json",
