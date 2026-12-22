@@ -23,5 +23,6 @@
       "p": "data/guides.json",
       "s": "953d942bfd59cedfec4152406163018ae374ff1e502b69ff990b02b1f74e06f3"
     }
-  ]
+  ],
+  "base": "https://cdn.jsdelivr.net/gh/Crosstribe/ExileCompass@c10dda87aec3ce29a4202c0157cf736cef4f9d78/"
 }
