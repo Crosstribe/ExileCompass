@@ -1,150 +1,76 @@
-﻿EXILE COMPASS — проводник по кампании Path of Exile 2 (на русском)
+﻿EXILE COMPASS - a Path of Exile 2 campaign companion overlay
 =========================================================================
 
-ЧТО ЭТО
-Разделы — иконки на панели слева (наведи — увидишь подсказку).
-Окно поверх игры, которое ведёт по всей кампании (Акты 1–6,
-версия игры 1.0) и подсказывает, что делать дальше:
+Fan-made tool. Not affiliated with or endorsed by Grinding Gear Games.
+Interface in English and Russian (Settings - Program). Campaign steps and
+build notes are currently in Russian.
 
-  • Главная   — твой персонаж, прогресс кампании, награды, смерти, время.
-  • Маршрут   — шаги по зонам. Переключаются сами, когда ты заходишь
-                в новую зону. Важные награды выделены золотым,
-                у боссов — красная карточка: чем бьёт и как готовиться.
-                Внизу — «Ближайшая награда»: клик переносит к ней.
-                При уходе в новый акт программа предупредит, если
-                остались неотмеченные награды.
-  • Билд      — план прокачки для всех 10 классов (и дерево талантов
-                для 8 из них).
-                При повышении уровня всплывает подсказка.
-  • Вещи      — строка поиска для торговца и проверка вещей: наведи
-                курсор на вещь в игре и нажми Ctrl+C.
-                Там же кнопка «Узнать цену» (как в PoE Overlay II):
-                самые дешёвые лоты с сайта торговли, кнопка «Написать»
-                копирует сообщение продавцу, «Открыть на сайте» —
-                полный поиск. В ⚙ можно включить проверку цены сразу
-                после Ctrl+C и выбрать лигу.
-  • Рынок (⚖) — курсы валют с биржи обмена pathofexile.com (как
-                «Рыночные цены» в PoE Overlay II); курс божественной
-                сферы всегда виден в шапке окна.
-  • Поиск     — поиск по всему маршруту («дух», «сопротивлен») и список
-                всех постоянных наград кампании: что взято, что пропущено.
-  ⚙           — настройки: ник, лог игры, вид, ярлык, время по актам
-                и рекорды (лучшее время каждого акта).
-  ▾           — компактный режим: остаются только текущие шаги.
+WHAT IT IS
+An always-on-top window that guides you through the whole campaign
+(Acts 1-6, game version 1.0) and tells you what to do next. Sections are
+the icons on the left rail - hover for a label.
 
-БЕЗОПАСНО ЛИ ЭТО
-Оверлей не внедряется в игру, не читает её память и не нажимает кнопки
-за тебя. Он использует только то, что разрешено правилами GGG:
-лог Client.txt, буфер обмена (Ctrl+C) и, по желанию, твой открытый
-профиль на сайте игры. Оверлей не связан с Grinding Gear Games.
+  - Home     - your character, campaign progress, rewards, deaths, time.
+  - Route    - steps by zone. They switch automatically as you enter a
+               new zone. Important rewards are highlighted; bosses get a
+               red card: what they hit with and how to prepare. The app
+               warns you if you leave an act with rewards unchecked.
+  - Build    - leveling plans for all 10 classes (in-game passive-tree
+               planner for 8 of them). A hint pops up when you level up.
+  - Items    - hover an item in game and press Ctrl+C: price check with
+               the cheapest listings from the trade site (like PoE
+               Overlay II), a "whisper" button and a link to the full
+               search.
+  - Market   - currency rates from the in-game exchange (pathofexile.com).
+  - Search   - search the whole route and list every permanent campaign
+               reward: taken vs. missed.
+  Gear icon  - settings: name, game log, look, shortcut, act records.
 
-УСТАНОВКА
-1. Нажми на архив правой кнопкой → «Извлечь все». Запускать прямо из
-   архива нельзя — программа не найдёт свои файлы.
-2. Открой папку ExileCompass и запусти ExileCompass.exe двойным кликом
-   (запасной вариант — Start.bat).
-   Если Windows напишет «Windows защитила ваш компьютер» —
-   нажми «Подробнее» → «Выполнить в любом случае».
-   Программа сама добавит себя в меню «Пуск» и предложит ярлык на рабочем
-   столе — дальше запускай её оттуда.
-3. Через несколько секунд справа на экране появится окно программы,
-   а на панели задач — её кнопка. Игра для этого не нужна.
-4. В игре: Настройки → Графика → режим окна «Оконный полноэкранный».
-   В обычном полноэкранном режиме окна поверх игры не видны.
+IS IT SAFE
+The overlay does not inject into the game, read its memory, or press any
+buttons for you. It uses only what GGG's rules allow: the Client.txt log,
+the clipboard (Ctrl+C) and, optionally, your public profile on the site.
 
-Ничего устанавливать не нужно: всё уже есть в Windows 10/11.
+INSTALL
+1. Right-click the archive - "Extract All". Do not run it from inside the
+   archive - it won't find its files.
+2. Open the folder and run ExileCompass.exe (or Start.bat).
+   If Windows says "Windows protected your PC" (the launcher is not
+   code-signed), click "More info" - "Run anyway", or just use Start.bat.
+3. After a few seconds the window appears on the right. The game does not
+   need to be running.
+4. In game: Settings - Graphics - Window mode: Windowed Fullscreen.
+   Overlays are not visible over exclusive fullscreen.
 
-ОКНО ПРОГРАММЫ
-Это обычное окно: его можно открыть без игры, кликать по вкладкам,
-вводить ник, выбирать класс, читать маршрут и билды.
-  —  в правом верхнем углу сворачивает окно на панель задач
-  ✕  закрывает программу
-  Тяни за верхнюю часть окна, чтобы переместить его
-Когда активна игра, окно висит поверх неё, а клики по нему не
-отбирают у игры управление.
+Nothing to install - everything needed ships with Windows 10/11.
 
-УПРАВЛЕНИЕ (удобно на ноутбуке)
-  Кнопки «◀ Назад» и «Далее ▶» внизу окна — шаги маршрута
-  Alt + →     следующий шаг
-  Alt + ←     предыдущий шаг
-  Alt + ↓     скрыть / показать окно
-  Alt + ↑     переключить вкладку (Маршрут → Билд → Предмет)
-  Ctrl + C    по предмету в игре — проверка вещи
-  Клик по шагу или подсказке — отметить выполненным
-  Клик по таймеру — пауза
-  Иконка «P» в трее возле часов — показать/скрыть, настройки, выход
+CONTROLS (laptop-friendly)
+  "Back" / "Next" buttons at the bottom - route steps
+  Alt + Right   next step
+  Alt + Left    previous step
+  Alt + Down    hide / show the window
+  Alt + Up      switch tab
+  Ctrl + C      on an item in game - price check
+  Click a step  mark it done
+  Tray icon "P" near the clock - show/hide, settings, exit
+All shortcuts can be changed in Settings - Hotkeys.
 
-Alt+стрелки работают только пока активна игра или окно программы;
-в браузере и других программах они работают как обычно. Сочетания
-можно поменять в программе: Настройки → Горячие клавиши.
-
-ДЕРЕВО ТАЛАНТОВ
-Файлы с деревом талантов для всех 8 классов уже лежат в программе
-(папка data\builds). В самой игре есть планировщик билдов: он
-подсвечивает прямо на дереве, какие таланты брать.
-  1. Вкладка «Билд» → выбери класс → «Установить дерево талантов».
-  2. В игре: дерево пассивок (P) → синяя кнопка слева вверху.
-  3. Выбери «<Класс> 1». Прошёл эту часть — выбери «<Класс> 2» и т. д.
-Заодно планировщик показывает камни и вещи из того же гайда.
-Авторы билдов: GuyThatDies, Woolie, BigDaddy Gaming, Fubgun, DEADRABB1T
+PASSIVE TREE
+Tree files for 8 classes ship in the program (data\builds). The game has
+a build planner that highlights which passives to take.
+  1. Build tab - pick a class - "Install passive tree".
+  2. In game: passive tree (P) - blue planner button, top-left.
+  3. Pick "<Class> 1". When done, pick "<Class> 2", and so on.
+Build guides: GuyThatDies, Woolie, BigDaddy Gaming, Fubgun, DEADRABB1T
 (mobalytics.gg).
 
-КАК ОВЕРЛЕЙ УЗНАЁТ, ЧТО ПРОИСХОДИТ
-  • Зона и уровень зоны — из лога игры, сразу.
-  • Уровень и класс персонажа — из лога, при повышении уровня.
-    Если не определился — поправь кнопками + и – на вкладке «Билд».
-  • Вещи — когда ты нажимаешь Ctrl+C по предмету.
-  • Что на тебе надето — только если указать профиль (см. ниже).
-Чего оверлей видеть не может: что ты подобрал с земли и какие пассивки
-взял. Игра хранит это в своей памяти, а читать её нельзя — за это банят.
-Поэтому подсказки билда отмечаются кликом.
+UPDATES
+This build updates itself from GitHub. In the app: Settings - Program -
+Check for updates - Update. It downloads only changed files, verifies
+each one, and restarts.
 
-ПРОФИЛЬ НА PATHOFEXILE.COM (по желанию)
-На вкладке «Настройки» можно указать имя аккаунта (с номером, например
-Igrok#1234) и ник персонажа. Тогда оверлей раз в минуту читает с сайта,
-что на тебе надето, считает сопротивления и учитывает их в оценке вещей.
-Для этого на сайте pathofexile.com в настройках приватности должна быть
-открыта вкладка персонажей. Функция экспериментальная: заработает она
-или нет, станет понятно только с твоим аккаунтом — нажми «Проверить
-связь». Регистрировать ничего не нужно, пароль не требуется.
-
-СВОИ ПОДСКАЗКИ
-«Настройки» → «Мои заметки». Пример:
-  {
-    "Вырубка": ["Купить у Ренли вторую Морозную бомбу"],
-    "Акт 2": ["На 28 уровне — первое возвышение"]
-  }
-Сохрани файл и нажми «Перечитать данные».
-
-ПРАВКА ДАННЫХ
-  data\route.json  — маршрут («!» в начале шага — важная награда,
-                     «?» — шаг по желанию)
-  data\builds.json — планы билдов и веса свойств для оценки вещей
-
-ЧТО НУЖНО ЗНАТЬ
-  • Названия зон и большинства камней — из официальной русской
-    локализации; в скобках рядом английское название. Имена некоторых
-    боссов и предметов оставлены по-английски.
-  • Дуэлянт и Тень — по гайдам для 1.0. Остальные 8 классов — по гайдам
-    для 0.5 (Ведьма и Друид — для 0.4). В 1.0 многие умения переделаны:
-    если камень не находится, сверься с гайдом (кнопка на вкладке «Билд»).
-  • Для Дуэлянта и Тени пока нет файлов дерева для планировщика в игре —
-    дерево смотри в гайде на сайте.
-  • Русские названия зон Актов 5–6 и камней новых классов — мой перевод,
-    официальные могут отличаться. Если маршрут в Актах 5–6 сам не
-    переключается — листай кнопками «Далее» / Alt+→ и напиши мне, как
-    зоны называются в игре, — поправлю.
-  • Формат строк русского клиента в логе и в тексте предметов я знаю
-    не полностью. Если уровень персонажа не определяется сам или
-    какое-то свойство вещи не распознаётся — напиши, поправлю.
-  • Обновлено 17 декабря 2026 под версию 1.0: Интерлюдии убраны,
-    добавлены Акты 5–6, классы Дуэлянт и Тень, карточки боссов.
-
-ЕСЛИ НЕ ЗАПУСКАЕТСЯ
-Если при запуске случилась ошибка, сам откроется Блокнот с её текстом
-(файл startup_error.txt) — пришли этот текст. Ещё можно запустить
-Start_Debug.bat: откроется чёрное окно, где видно, что происходит.
-Настройки и прогресс хранятся отдельно от программы, в папке
-%APPDATA%\ExileCompass (удали её для сброса). Поэтому папку программы
-можно отдавать другим. Проще всего: Настройки → Программа →
-«Собрать архив для друга».
+IF IT DOES NOT START
+A Notepad window opens automatically with the error (startup_error.txt) -
+send it. You can also run Start_Debug.bat to see a console with details.
+Settings and progress are stored separately in %APPDATA%\ExileCompass
+(delete that folder to reset), so the program folder is safe to share.
