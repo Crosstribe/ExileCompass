@@ -1,15 +1,15 @@
 {
-  "build": "202612221720",
+  "build": "202612221721",
   "ver": "1.0",
-  "notes": "Новая палитра выбора цвета",
+  "notes": "Ускорено обновление",
   "files": [
     {
       "p": "ExileCompass.ps1",
-      "s": "6998729118c174a62fedfee80827be0ab4da59ca98f72c3cf0c4dff70a6938c2"
+      "s": "751f24587148dcead5c2fe3799babdc29f4a547b3c9e9efddc609a855d627a9f"
     },
     {
       "p": "data/update.json",
-      "s": "edeaac37f86a0acfde08a1ad4b0cd1c2d1d12764bbf27e0f54ab49f9d0944807"
+      "s": "6dff8f20c57525996c538513b85240094e6b43dd55bf0de2e6623430da6c0be3"
     },
     {
       "p": "data/route.json",
