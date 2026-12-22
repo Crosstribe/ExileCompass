@@ -1,0 +1,22 @@
+{
+  "build": 202612221600,
+  "notes": "Переключатель языка, цены в «Дарах», плавная палитра, подстройка под монитор.",
+  "files": [
+    {
+      "p": "ExileCompass.ps1",
+      "s": "9268aa56da1cb58cff8fe04cadee533b0bb934c0b76529ef120b3b33e31c48e0"
+    },
+    {
+      "p": "data/route.json",
+      "s": "d36c2c76286aff9cf217da3cb106d896e04ea0b033f5c44f12463331f13d5585"
+    },
+    {
+      "p": "data/builds.json",
+      "s": "74a338f81d6b3958985340b6f004d4c41c69ca78aacb01fccb934c144ea266d0"
+    },
+    {
+      "p": "data/guides.json",
+      "s": "953d942bfd59cedfec4152406163018ae374ff1e502b69ff990b02b1f74e06f3"
+    }
+  ]
+}
