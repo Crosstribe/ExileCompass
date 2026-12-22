@@ -1,15 +1,15 @@
 {
-  "build": "202612221721",
+  "build": "202612221730",
   "ver": "1.0",
-  "notes": "Ускорено обновление",
+  "notes": "Фон окон — только готовые темы",
   "files": [
     {
       "p": "ExileCompass.ps1",
-      "s": "751f24587148dcead5c2fe3799babdc29f4a547b3c9e9efddc609a855d627a9f"
+      "s": "59f89586b44f06f35a3f3ce2b6b5c1a60ba82fab81bf42c33feb8c6a71ba0172"
     },
     {
       "p": "data/update.json",
-      "s": "6dff8f20c57525996c538513b85240094e6b43dd55bf0de2e6623430da6c0be3"
+      "s": "03a495ac6441001481ffea239276688e2c8baef659bddadc61a2ef256954e337"
     },
     {
       "p": "data/route.json",
@@ -23,6 +23,5 @@
       "p": "data/guides.json",
       "s": "953d942bfd59cedfec4152406163018ae374ff1e502b69ff990b02b1f74e06f3"
     }
-  ],
-  "base": "https://cdn.jsdelivr.net/gh/Crosstribe/ExileCompass@1841dcbb0b0eb588fa70c5f407d5bf3992c13470/"
+  ]
 }
